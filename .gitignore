@@ -1,0 +1,11 @@
+# This ignores the entire dataset folder and everything inside it
+dataset/
+
+# --- Ignore Trained Models ---
+# This ignores the models folder (large .npy or .h5 files)
+models/
+
+# --- Ignore Python & Jupyter Junk ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
